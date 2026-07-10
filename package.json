@@ -1,0 +1,36 @@
+{
+  "name": "@pulsbase/sdk",
+  "version": "1.0.0",
+  "description": "The official TypeScript & JavaScript SDK for Pulsbase, the AI-native HTTP edge database where your data thinks.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pulsbase/sdk-js.git"
+  },
+  "keywords": [
+    "pulsbase",
+    "database",
+    "edge",
+    "serverless",
+    "sql",
+    "ai",
+    "vector",
+    "semantic-search",
+    "mcp"
+  ],
+  "author": "Solo Founder <hello@pulsbase.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/pulsbase/sdk-js/issues"
+  },
+  "homepage": "https://pulsbase.com"
+}
